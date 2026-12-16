@@ -22,7 +22,8 @@ jobs:
         uses: azure/login@v3
         with:
           creds: ${{ secrets.AZURE_CREDENTIALS }}
-
+      - name: Create resource group
+        run: az group create --name ${{ env.AZURE_RG }} --location westeurope --subscription ${{ env.AZURE_SUBSCRIPTION }}
       - name: Deploy SQL Server ARM template
         id: deploy-sql-server
         uses: azure/arm-deploy@v2
