@@ -7,7 +7,7 @@ on:
 
 env:
   AZURE_RG: github-actions
-  AZURE_SUBSCRIPTION: 30a911a0-bad6-47e9-8aeb-507c96ed5d18
+  AZURE_SUBSCRIPTION: 1e1eac7c-1f07-4c0a-b5f8-978458ad53f8
 
 jobs:
   create-sql-databases:
